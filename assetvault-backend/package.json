@@ -1,0 +1,18 @@
+{
+  "name": "assetvault-backend",
+  "version": "1.0.0",
+  "description": "Asset/Property management API demonstrating OOP properties and SOLID principles",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "demo": "node src/examples/demo.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}
